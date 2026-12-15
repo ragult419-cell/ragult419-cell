@@ -19,7 +19,6 @@ I build machine learning systems for real-world data, with a focus on healthcare
 | [**takeback**](YOUR-TAKEBACK-REPO-LINK) | AI chess opponent that replicates individual playstyles using a PyTorch model over Maia v3 probabilities and player pacing data (~60% accuracy), served in a Dockerized web app. *Top 10 finalist, Gator Hack V.* |
 | [**Chaos Wall**](YOUR-CHAOSWALL-REPO-LINK) | LSTM and Hamiltonian Neural Networks trained on 500 double-pendulum simulations (~90K windows) on HiPerGator, with 500GB+ of data stored as compressed Parquet. *Presented at the Gator AI Research Symposium.* |
 | [**Adaptive Traffic Sensing (NSF REU)**](YOUR-REU-REPO-LINK) | Segment-to-sensor mapping for a graph attention network (GMAN), so traffic sensors can be added, removed or relocated without retraining. Evaluated on 550K+ records. |
-| [**Portfolio Site**](https://YOUR-USERNAME.github.io) | My personal website with projects and resume. |
 
 ---
 
@@ -31,20 +30,12 @@ I build machine learning systems for real-world data, with a focus on healthcare
 
 **Data:** NumPy · Pandas · Parquet · Statistics · Hypothesis Testing
 
-**Tools:** Git / GitHub · Docker · HiPerGator · Google Colab · DSI Studio
-
----
-
-### Experience Highlights
-
-- **Norman Fixel Institute (2026–Present):** diffusion MRI tractography and connectome modeling for neurodegenerative disease research.
-- **UNLV NSF REU (Summer 2026):** adaptive sensor mapping for graph attention networks; trained and evaluated on 550K+ records.
-- **UF Data Science & Informatics Club (2025–Present):** run workshops (about 30 attendees each) on LLM integration, AI agents and Pandas.
+**Tools:** Git / GitHub · HiPerGator · Google Colab · DSI Studio
 
 ---
 
 ### Get in Touch
 
-- 🌐 Portfolio: [YOUR-USERNAME.github.io](https://YOUR-USERNAME.github.io)
+- 🌐 Portfolio: [Personal Website](https://ragult419-cell.github.io/)
 - 💼 LinkedIn: [linkedin.com/in/ragul-thiyagarajan](https://www.linkedin.com/in/ragul-thiyagarajan)
-- 📧 Email: YOUR-EMAIL
+- 📧 Email: ragult770@gmail.com
