@@ -1,12 +1,12 @@
-## Hi, I'm Ragul Thiyagarajan
+## Hello, I'm Ragul Thiyagarajan
 
 **Data Science @ University of Florida (Class of 2028) · ML research in healthcare and neuroimaging**
 
-I build machine learning systems for real-world data, with a focus on healthcare. My current research at the Norman Fixel Institute uses diffusion MRI tractography to model white matter, with the goal of a deep learning model for Alzheimer's detection.
+I build machine learning systems for real-world data.
 
-- 🔬 **Currently:** Research Assistant at the **Norman Fixel Institute for Neurological Diseases**. I run diffusion MRI pipelines in DSI Studio (SRC creation, QC, GQI/QSDR reconstruction) and build toward deep learning on connectome features.
-- 📈 **Previously:** NSF REU at **UNLV**. I built a sensor-adaptive graph attention model on 550K+ traffic records, presented at a research symposium, and am now developing a paper with my mentors.
-- 🎓 **Leadership:** Workshop Coordinator at UF's **Data Science and Informatics Club**, the largest data science club in Florida (selected from 150+ applicants). I teach LLM API, AI agent and prompt engineering workshops.
+- 🔬 **Currently:** Researcher at the **Norman Fixel Institute for Neurological Diseases**. Deep learning research on brain connectomes (maps of the brain's wiring) from MRI scans, aimed at detecting neurodegenerative diseases like Alzheimer's.
+- 📈 Before: NSF-funded research intern at UNLV. I upgraded an AI traffic-prediction model (GMAN) so it keeps working when traffic sensors are added, removed, or moved, with no retraining and no loss in accuracy. Tested on 550K+ traffic records across Las Vegas highways and presented at a research symposium. Now working with my mentors toward a paper.
+- 🎓 Leadership: Workshop Coordinator at UF's Data Science and Informatics Club, the largest data science club in Florida, selected from 150+ applicants. I teach students to build with AI: chatbots, AI agents, and how to write effective prompts. I also help lead a team of 6 and run the club's events.
 - 📍 Looking for **Summer 2027** ML / data science internships, especially in healthcare.
 
 ---
