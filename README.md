@@ -19,9 +19,3 @@ I build machine learning systems for real-world data.
 | [**takeback**](https://github.com/sair9991/takeback) | AI chess clone that replicates individual playstyles using custom MLP over Maia v3 probabilities and player pacing data (~60% accuracy), served in a Dockerized web app. *Top 10 finalist at Gator Hack V.* |
 | [**Chaos Wall**](http://github.com/Rishab-Mal/TheChaosWall) | LSTM and Hamiltonian Neural Networks trained on 500 double-pendulum simulations (~90K windows) on HiPerGator, with 500GB+ of data stored as compressed Parquet. *Presented at the Gator AI Research Symposium.* |
 | [**Adaptive Traffic Sensing (NSF REU)**]() | Segment-to-sensor mapping for a graph attention network (GMAN), so traffic sensors can be added, removed or relocated without retraining. Evaluated on 550K+ records. |
-
-
-### Get in Touch
-
-- 💼 LinkedIn: [linkedin.com/in/ragul-thiyagarajan](https://www.linkedin.com/in/ragul-thiyagarajan)
-- 📧 Email: ragult770@gmail.com
