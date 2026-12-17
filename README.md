@@ -15,8 +15,8 @@ I build machine learning systems for real-world data.
 
 | Project | What it is |
 |---|---|
-| [**NADIA**](YOUR-NADIA-REPO-LINK) | Converts stethoscope audio to spectrograms and fine-tunes EfficientNet to detect asthma and pneumonia. A custom `MetaDataWeightNet` weights patient age and gender to improve accuracy. *Hacklytics, Georgia Tech.* |
-| [**takeback**](YOUR-TAKEBACK-REPO-LINK) | AI chess opponent that replicates individual playstyles using a PyTorch model over Maia v3 probabilities and player pacing data (~60% accuracy), served in a Dockerized web app. *Top 10 finalist, Gator Hack V.* |
+| [**NADIA**](YOUR-NADIA-REPO-LINK) | Converts stethoscope audio to spectrograms and fine-tunes EfficientNet to detect asthma and pneumonia. A custom `MetaDataWeightNet` weights patient age and gender to improve accuracy. Built for Hackyltics at Georgia Tech |
+| [**takeback**](YOUR-TAKEBACK-REPO-LINK) | AI chess clone that replicates individual playstyles using custom MLP over Maia v3 probabilities and player pacing data (~60% accuracy), served in a Dockerized web app. *Top 10 finalist at Gator Hack V.* |
 | [**Chaos Wall**](YOUR-CHAOSWALL-REPO-LINK) | LSTM and Hamiltonian Neural Networks trained on 500 double-pendulum simulations (~90K windows) on HiPerGator, with 500GB+ of data stored as compressed Parquet. *Presented at the Gator AI Research Symposium.* |
 | [**Adaptive Traffic Sensing (NSF REU)**](YOUR-REU-REPO-LINK) | Segment-to-sensor mapping for a graph attention network (GMAN), so traffic sensors can be added, removed or relocated without retraining. Evaluated on 550K+ records. |
 
